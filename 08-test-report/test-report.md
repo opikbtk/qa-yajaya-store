@@ -147,9 +147,9 @@ tapi tombol utamanya tidak.
 
 ## 6. Wawancara
 
-**Blocked.** Sampai jendela Tahap 7 tutup (2 Des 2026) belum ada
-narasumber QA/tester berpengalaman minimal 3 tahun yang ditemukan,
-jadi bagian ini tidak diisi dari hasil wawancara dan tidak dikarang.
+**Blocked.** Sampai dengan 11 Desember 2026, wawancara belum terlaksana karena belum tersedia narasumber QA/tester berpengalaman minimal 3 tahun yang berhasil dikonfirmasi. Oleh karena itu, bagian ini tidak diisi dengan hasil wawancara dan tidak dibuat berdasarkan asumsi atau jawaban fiktif.
+
+Tindak lanjut: mencari kandidat narasumber, menghubungi kandidat, dan menjadwalkan wawancara apabila ada yang bersedia.
 
 ## 7. Kesimpulan dan Rekomendasi
 
