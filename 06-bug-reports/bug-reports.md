@@ -44,10 +44,12 @@ Dokumen ini berisi bug yang ditemukan pada website yajaya.store yang diuji pada 
 - Harapan: nama toko cukup ditulis sekali.
 
 ## BUG-09 — Footer "©2026YAJAYA STORE" tanpa spasi | Cosmetic
+- Status retest: Pada 3 Desember 2026, masalah tidak ditemukan kembali (TC-NV04). Footer sudah menampilkan format "© 2026 YAJAYA STORE".
 - Sumber: pengecekan 20 Nov 2026. Setiap footer tertulis "©2026YAJAYA STORE".
 - Harapan: "© 2026 YAJAYA STORE".
 
 ## BUG-10 — Iframe peta di /kontak tampil kosong | Minor (kandidat)
+- Status retest: Pada 3 Desember 2026, peta tampil lengkap saat diuji ulang (TC-NV05). Temuan awal kemungkinan bersifat sementara dan tidak muncul kembali saat retest.
 - Sumber: pengecekan 20 Nov 2026. Iframe peta di halaman kontak tampil kosong saat dibuka.
 - Harapan: peta lokasi toko tampil, atau iframe dihapus kalau memang tidak dipakai. Perlu dicek ulang, bisa jadi masalah jaringan saat pengecekan.
 
@@ -79,4 +81,4 @@ Dokumen ini berisi bug yang ditemukan pada website yajaya.store yang diuji pada 
 - Harapan: kolom nomor WhatsApp dan alamat pengiriman kosong kalau profil belum diisi, atau terisi dari data profil yang sebenarnya.
 - Catatan: kalau pengguna tidak sadar dan langsung submit, pesanan bisa terkirim dengan nomor WA dan alamat yang salah.
 
-Semua bug di atas ditemukan selama pengujian 2-4 Desember 2026; BUG-01 sampai BUG-08 sudah di-retest tanggal 3 Desember.
+BUG-01 sampai BUG-10 merupakan temuan awal dari pengecekan 20 November 2026. BUG-01 sampai BUG-08 telah di-retest pada 3 Desember 2026, dengan BUG-09 dan BUG-10 tidak ditemukan kembali. BUG-11 ditemukan saat eksekusi formal 3 Desember 2026, sedangkan BUG-12 sampai BUG-14 ditemukan melalui scan OWASP ZAP dan BUG-15 ditemukan saat pemeriksaan dashboard pada 4 Desember 2026.
