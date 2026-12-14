@@ -83,6 +83,8 @@ Pengujian di proyek ini dilakukan sebagai **tester dari sisi pelanggan**. Artiny
 
 Konsekuensinya, defect yang dilaporkan di sini selalu disertai langkah reproduksi dari antarmuka pengguna, bukan dari baris kode. Kalau sebuah masalah hanya bisa dibuktikan dengan membaca kode, masalah itu tidak dilaporkan sebagai bug di laporan ini.
 
+Sudut pandang ini dipilih supaya hasil pengujian mencerminkan pengalaman pelanggan yang sebenarnya, bukan kondisi internal sistemnya.
+
 ## 3. Alasan Pemilihan Metode
 
 ### Metode Pengujian
