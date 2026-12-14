@@ -8,7 +8,7 @@ Folder ini berisi panduan wawancara dengan QA/tester berpengalaman (minimal 3 ta
 
 **Status: Blocked** — wawancara belum terlaksana karena belum tersedia narasumber QA/tester yang memenuhi kriteria pengalaman minimal 3 tahun.
 
-Sampai dengan 11 Desember 2026, belum ada narasumber yang berhasil dikonfirmasi. Oleh karena itu, hasil wawancara tidak dicantumkan dalam laporan akhir dan tidak dibuat berdasarkan asumsi atau jawaban fiktif.
+Sampai dengan 14 Desember 2026, belum ada narasumber yang berhasil dikonfirmasi. Pencarian dilanjutkan sampai batas akhir pengumpulan 19 Desember 2026. Oleh karena itu, hasil wawancara tidak dicantumkan dalam laporan akhir dan tidak dibuat berdasarkan asumsi atau jawaban fiktif.
 
 ## Tindak Lanjut
 
