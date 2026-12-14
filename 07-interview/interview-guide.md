@@ -64,9 +64,25 @@ Kisi-kisi yang ingin digali (catatan pewawancara, bukan pernyataan narasumber): 
 Jawaban narasumber:
 > (diisi saat wawancara — belum ada jawaban)
 
-### E. Penutup
-13. Satu saran terpenting untuk mahasiswa yang baru belajar QA?
-14. Apakah ada dokumen/contoh test plan yang boleh dijadikan referensi (tanpa data rahasia perusahaan)?
+### F. Kondisi lapangan & karier
+Kisi-kisi yang ingin digali (catatan pewawancara, bukan pernyataan narasumber): kendala nyata di lapangan, pengujian tanpa dokumen kebutuhan yang lengkap, dan prospek karier tester untuk mahasiswa.
+
+21. Bagaimana strategi QA saat menguji aplikasi yang sudah jadi tanpa dokumen PRD/SRS yang lengkap? Ini kondisi kami saat menguji yajaya.store.
+22. Kendala apa yang paling sering muncul di lapangan, dan bagaimana menyiasatinya? Misalnya saat developer menolak bug report, atau akses ke sistem tidak diberikan.
+23. Sejauh mana QA dilibatkan sebelum proses coding dimulai, misalnya saat review desain UI/UX atau spesifikasi produk?
+24. Metrik apa yang berguna untuk melaporkan kualitas ke manajemen atau pemilik produk?
+25. Menurut Anda, apakah berkarier sebagai tester masih menjanjikan? Jenjang kariernya seperti apa (QA Engineer, Senior/Lead, SDET, QA Architect)?
+26. Apa kesalahan paling umum mahasiswa/pemula saat pertama kali menguji aplikasi web nyata?
+
+Jawaban narasumber:
+> (diisi saat wawancara — belum ada jawaban)
+
+### G. Penutup
+27. Satu saran terpenting untuk mahasiswa yang baru belajar QA?
+28. Apakah ada dokumen/contoh test plan yang boleh dijadikan referensi (tanpa data rahasia perusahaan)?
+
+Jawaban narasumber:
+> (diisi saat wawancara — belum ada jawaban)
 
 ## Setelah wawancara
 - Isi `interview-transcript.md`: tanggal, durasi, media, identitas narasumber (sesuai izin), ringkasan jawaban per nomor, kutipan penting, dan kesimpulan validasi.
