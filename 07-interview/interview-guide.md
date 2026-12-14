@@ -18,14 +18,22 @@ Diisi setelah kandidat ditemukan, dari profil publiknya (mis. LinkedIn) — buka
 
 ## Daftar pertanyaan (semi-terstruktur)
 ### A. Profil & pengalaman
-1. Sudah berapa lama bekerja sebagai QA/tester, dan di perusahaan/proyek apa saja?
-2. Jenis aplikasi apa yang paling sering diuji (web/mobile/API)? Pernah e-commerce?
-3. Tool apa yang dipakai sehari-hari (mis. Selenium/Playwright/Cypress, Postman, Jira, TestRail)?
+1. Boleh perkenalkan diri secara singkat: posisi saat ini, dan sudah berapa lama berkarier di bidang QA/testing?
+2. Jenis aplikasi apa yang paling sering diuji (web/mobile/API)? Pernah menangani e-commerce atau web katalog produk?
+3. Tool apa yang dipakai sehari-hari (mis. Cypress/Playwright/Selenium, Postman, Jira, TestRail)?
+
+Jawaban narasumber:
+> (diisi saat wawancara — belum ada jawaban)
 
 ### B. Metode & standar
-4. Dalam proyek nyata, kapan memakai black-box vs white-box vs grey-box? Beri contoh.
-5. Apakah tim Anda memakai standar seperti ISO/IEC/IEEE 29119 atau ISO/IEC 25010? Kalau ya, bagian mana yang benar-benar dipakai — dan kalau tidak, kenapa?
-6. Bagaimana Anda menentukan test case cukup (coverage, risk-based, atau berdasarkan waktu)?
+4. Dalam proyek nyata, kapan memakai black-box, grey-box, dan white-box? Beri contohnya.
+5. Kapan teknik equivalence partitioning dan boundary value analysis paling tepat dipakai, misalnya untuk modul login/register?
+6. Apakah tim Anda memakai standar seperti ISO/IEC/IEEE 29119 atau ISO/IEC 25010? Kalau ya, bagian mana yang benar-benar dipakai — dan kalau tidak, kenapa?
+7. Bagaimana Anda menentukan test case sudah cukup (coverage, risk-based, atau berdasarkan waktu)?
+8. Bagaimana menjaga traceability dari requirement ke test case?
+
+Jawaban narasumber:
+> (diisi saat wawancara — belum ada jawaban)
 
 ### C. Manual vs otomatis
 7. Kapan testing manual lebih tepat daripada otomatis, dan sebaliknya?
