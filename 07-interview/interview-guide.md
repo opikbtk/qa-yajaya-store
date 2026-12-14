@@ -1,12 +1,20 @@
 # Panduan Wawancara QA / Tester Berpengalaman (≥3 tahun)
 Tujuan: validasi profesional atas temuan testing yajaya.store + praktik QA di industri.
-Format: online (Google Meet/Zoom/WA call) atau offline. Durasi target 30-45 menit. Rekam hanya dengan izin.
+Format: online (Google Meet/Zoom/WA call) atau offline. Durasi target 30-45 menit.
+Minta izin sebelum merekam, menyalin, atau mengutip jawaban narasumber.
 
 ## Kriteria narasumber (cek sebelum wawancara)
 - [ ] Pengalaman QA / Software Tester minimal 3 tahun (minta bukti: LinkedIn / CV / portofolio — jangan catat data sensitif di repo publik)
 - [ ] Pernah menguji website / e-commerce (lebih baik) atau aplikasi web
 - [ ] Pernah memakai black-box + white-box/grey-box dan/atau testing otomatis
 - [ ] Bersedia namanya dicantumkan di laporan (atau anonim — sepakati di awal)
+
+## Profil narasumber
+Diisi setelah kandidat ditemukan, dari profil publiknya (mis. LinkedIn) — bukan hasil wawancara.
+
+| Periode | Perusahaan | Peran | Fokus utama |
+|---|---|---|---|
+| (belum ada kandidat) | | | |
 
 ## Daftar pertanyaan (semi-terstruktur)
 ### A. Profil & pengalaman
