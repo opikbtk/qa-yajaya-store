@@ -90,7 +90,7 @@ Jawaban narasumber:
 - Minta narasumber mengonfirmasi ringkasan sebelum dimasukkan ke laporan akhir.
 
 ## Status
-- [ ] Kandidat narasumber dicari — BELUM ADA (butuh nama/kontak dari user atau pencarian LinkedIn/komunitas)
+- [ ] Kandidat narasumber dicari — BELUM ADA (pencarian dilanjutkan; batas akhir pengumpulan 19 Des 2026)
 - [ ] Jadwal wawancara — BELUM
 - [ ] Transkrip — BELUM
 
