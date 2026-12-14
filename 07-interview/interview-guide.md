@@ -36,9 +36,21 @@ Jawaban narasumber:
 > (diisi saat wawancara — belum ada jawaban)
 
 ### C. Manual vs otomatis
-7. Kapan testing manual lebih tepat daripada otomatis, dan sebaliknya?
-8. Berapa persen test case yang biasanya diotomatisasi di proyek Anda? Apa kendalanya?
-9. Tool otomatis apa yang Anda rekomendasikan untuk website multi-halaman seperti yajaya.store, dan kenapa?
+9. Bagaimana cara tim Anda menyeimbangkan porsi manual dan otomatis? Apakah semua skenario perlu diotomatisasi?
+10. Bagaimana memilih kandidat test untuk automation, dan berapa persen test case yang biasanya diotomatisasi di proyek Anda? Apa kendalanya?
+11. Tool otomatis apa yang Anda rekomendasikan untuk website multi-halaman seperti yajaya.store, dan kenapa?
+12. Seberapa luas regression testing yang dilakukan setiap ada update fitur kecil?
+13. Bagaimana mengelola test environment dan test data supaya hasil pengujian konsisten?
+
+Jawaban narasumber:
+> (diisi saat wawancara — belum ada jawaban)
+
+### D. Keamanan & performa
+14. Selain fungsionalitas fitur, sejauh mana QA melakukan pengecekan keamanan dasar, misalnya validasi input (XSS/SQL injection) dan header keamanan, sebelum rilis ke production?
+15. Bagaimana pengujian performa dilakukan di tim Anda — kapan cukup load ringan, kapan perlu stress test?
+
+Jawaban narasumber:
+> (diisi saat wawancara — belum ada jawaban)
 
 ### D. Validasi temuan kami (tunjukkan bug report)
 10. Dari temuan ini, mana yang menurut Anda Critical/Major/Minor — dan kenapa? (BUG-01 s.d. BUG-04)
