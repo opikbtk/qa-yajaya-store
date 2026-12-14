@@ -52,10 +52,17 @@ Jawaban narasumber:
 Jawaban narasumber:
 > (diisi saat wawancara — belum ada jawaban)
 
-### D. Validasi temuan kami (tunjukkan bug report)
-10. Dari temuan ini, mana yang menurut Anda Critical/Major/Minor — dan kenapa? (BUG-01 s.d. BUG-04)
-11. Apakah ada temuan yang menurut Anda bukan bug, melainkan keterbatasan desain? Mana?
-12. Perbaikan apa yang paling prioritas untuk pemilik toko?
+### E. Validasi temuan kami (tunjukkan bug report)
+Kisi-kisi yang ingin digali (catatan pewawancara, bukan pernyataan narasumber): apakah klasifikasi severity kami masuk akal, temuan mana yang sebenarnya keterbatasan desain, dan urutan perbaikan yang paling berdampak untuk toko kecil.
+
+16. Bagaimana Anda membedakan severity dan priority sebuah defect?
+17. Dari temuan kami, mana yang menurut Anda Major/Minor/Cosmetic — dan kenapa? Sorotannya: BUG-11 (tombol "Pesan Sekarang" regresi ke halaman login), BUG-01/BUG-02 (filter dan lightbox galeri rusak), BUG-15 (form order terisi data dummy), dan BUG-12 s.d. BUG-14 (header keamanan tidak dipasang).
+18. Apakah ada temuan yang menurut Anda bukan bug, melainkan keterbatasan desain? Mana?
+19. Perbaikan apa yang paling prioritas untuk pemilik toko?
+20. Apa kriteria utama menyatakan aplikasi siap rilis, terutama jika masih ada bug minor yang belum diperbaiki? Siapa yang menentukan keputusan rilis (go/no-go), dan sejauh mana QA ikut menentukan?
+
+Jawaban narasumber:
+> (diisi saat wawancara — belum ada jawaban)
 
 ### E. Penutup
 13. Satu saran terpenting untuk mahasiswa yang baru belajar QA?
