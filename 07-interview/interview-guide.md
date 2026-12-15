@@ -19,35 +19,30 @@ Diisi setelah kandidat ditemukan, dari profil publiknya (mis. LinkedIn) — buka
 ## Daftar pertanyaan (semi-terstruktur)
 ### A. Profil & pengalaman
 1. Boleh perkenalkan diri secara singkat: posisi saat ini, dan sudah berapa lama berkarier di bidang QA/testing?
-2. Jenis aplikasi apa yang paling sering diuji (web/mobile/API)? Pernah menangani e-commerce atau web katalog produk?
-3. Tool apa yang dipakai sehari-hari (mis. Cypress/Playwright/Selenium, Postman, Jira, TestRail)?
+2. Jenis aplikasi apa yang paling sering diuji (web/mobile/API)? Pernah menangani e-commerce atau web katalog produk? Tool apa yang dipakai sehari-hari?
 
 Jawaban narasumber:
 > (diisi saat wawancara — belum ada jawaban)
 
 ### B. Metode & standar
-4. Dalam proyek nyata, kapan memakai black-box, grey-box, dan white-box? Beri contohnya.
-5. Kapan teknik equivalence partitioning dan boundary value analysis paling tepat dipakai, misalnya untuk modul login/register?
-6. Apakah tim Anda memakai standar seperti ISO/IEC/IEEE 29119 atau ISO/IEC 25010? Kalau ya, bagian mana yang benar-benar dipakai — dan kalau tidak, kenapa?
-7. Bagaimana Anda menentukan test case sudah cukup (coverage, risk-based, atau berdasarkan waktu)?
-8. Bagaimana menjaga traceability dari requirement ke test case?
+3. Dalam proyek nyata, kapan memakai black-box, grey-box, dan white-box? Beri contohnya.
+4. Kapan teknik equivalence partitioning dan boundary value analysis paling tepat dipakai, misalnya untuk modul login/register?
+5. Apakah tim Anda memakai standar seperti ISO/IEC/IEEE 29119 atau ISO/IEC 25010? Kalau ya, bagian mana yang benar-benar dipakai — dan kalau tidak, kenapa?
 
 Jawaban narasumber:
 > (diisi saat wawancara — belum ada jawaban)
 
 ### C. Manual vs otomatis
-9. Bagaimana cara tim Anda menyeimbangkan porsi manual dan otomatis? Apakah semua skenario perlu diotomatisasi?
-10. Bagaimana memilih kandidat test untuk automation, dan berapa persen test case yang biasanya diotomatisasi di proyek Anda? Apa kendalanya?
-11. Tool otomatis apa yang Anda rekomendasikan untuk website multi-halaman seperti yajaya.store, dan kenapa?
-12. Seberapa luas regression testing yang dilakukan setiap ada update fitur kecil?
-13. Bagaimana mengelola test environment dan test data supaya hasil pengujian konsisten?
+6. Bagaimana cara tim Anda menyeimbangkan porsi manual dan otomatis? Apakah semua skenario perlu diotomatisasi?
+7. Bagaimana memilih kandidat test untuk automation, dan berapa persen test case yang biasanya diotomatisasi di proyek Anda? Apa kendalanya?
+8. Tool otomatis apa yang Anda rekomendasikan untuk website multi-halaman seperti yajaya.store, dan kenapa?
 
 Jawaban narasumber:
 > (diisi saat wawancara — belum ada jawaban)
 
 ### D. Keamanan & performa
-14. Selain fungsionalitas fitur, sejauh mana QA melakukan pengecekan keamanan dasar, misalnya validasi input (XSS/SQL injection) dan header keamanan, sebelum rilis ke production?
-15. Bagaimana pengujian performa dilakukan di tim Anda — kapan cukup load ringan, kapan perlu stress test?
+9. Selain fungsionalitas fitur, sejauh mana QA melakukan pengecekan keamanan dasar, misalnya validasi input (XSS/SQL injection) dan header keamanan, sebelum rilis ke production?
+10. Bagaimana pengujian performa dilakukan di tim Anda — kapan cukup load ringan, kapan perlu stress test?
 
 Jawaban narasumber:
 > (diisi saat wawancara — belum ada jawaban)
