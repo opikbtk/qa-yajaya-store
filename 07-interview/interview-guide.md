@@ -50,11 +50,10 @@ Jawaban narasumber:
 ### E. Validasi temuan kami (tunjukkan bug report)
 Kisi-kisi yang ingin digali (catatan pewawancara, bukan pernyataan narasumber): apakah klasifikasi severity kami masuk akal, temuan mana yang sebenarnya keterbatasan desain, dan urutan perbaikan yang paling berdampak untuk toko kecil.
 
-16. Bagaimana Anda membedakan severity dan priority sebuah defect?
-17. Dari temuan kami, mana yang menurut Anda Major/Minor/Cosmetic — dan kenapa? Sorotannya: BUG-11 (tombol "Pesan Sekarang" regresi ke halaman login), BUG-01/BUG-02 (filter dan lightbox galeri rusak), BUG-15 (form order terisi data dummy), dan BUG-12 s.d. BUG-14 (header keamanan tidak dipasang).
-18. Apakah ada temuan yang menurut Anda bukan bug, melainkan keterbatasan desain? Mana?
-19. Perbaikan apa yang paling prioritas untuk pemilik toko?
-20. Apa kriteria utama menyatakan aplikasi siap rilis, terutama jika masih ada bug minor yang belum diperbaiki? Siapa yang menentukan keputusan rilis (go/no-go), dan sejauh mana QA ikut menentukan?
+11. Bagaimana Anda membedakan severity dan priority sebuah defect?
+12. Dari temuan kami, mana yang menurut Anda Major/Minor/Cosmetic — dan kenapa? Sorotannya: BUG-11 (tombol "Pesan Sekarang" regresi ke halaman login), BUG-01/BUG-02 (filter dan lightbox galeri rusak), BUG-15 (form order terisi data dummy), dan BUG-12 s.d. BUG-14 (header keamanan tidak dipasang).
+13. Apakah ada temuan yang menurut Anda bukan bug, melainkan keterbatasan desain? Perbaikan apa yang paling prioritas untuk pemilik toko?
+14. Apa kriteria utama menyatakan aplikasi siap rilis, terutama jika masih ada bug minor yang belum diperbaiki? Siapa yang menentukan keputusan rilis (go/no-go), dan sejauh mana QA ikut menentukan?
 
 Jawaban narasumber:
 > (diisi saat wawancara — belum ada jawaban)
@@ -62,19 +61,17 @@ Jawaban narasumber:
 ### F. Kondisi lapangan & karier
 Kisi-kisi yang ingin digali (catatan pewawancara, bukan pernyataan narasumber): kendala nyata di lapangan, pengujian tanpa dokumen kebutuhan yang lengkap, dan prospek karier tester untuk mahasiswa.
 
-21. Bagaimana strategi QA saat menguji aplikasi yang sudah jadi tanpa dokumen PRD/SRS yang lengkap? Ini kondisi kami saat menguji yajaya.store.
-22. Kendala apa yang paling sering muncul di lapangan, dan bagaimana menyiasatinya? Misalnya saat developer menolak bug report, atau akses ke sistem tidak diberikan.
-23. Sejauh mana QA dilibatkan sebelum proses coding dimulai, misalnya saat review desain UI/UX atau spesifikasi produk?
-24. Metrik apa yang berguna untuk melaporkan kualitas ke manajemen atau pemilik produk?
-25. Menurut Anda, apakah berkarier sebagai tester masih menjanjikan? Jenjang kariernya seperti apa (QA Engineer, Senior/Lead, SDET, QA Architect)?
-26. Apa kesalahan paling umum mahasiswa/pemula saat pertama kali menguji aplikasi web nyata?
+15. Bagaimana strategi QA saat menguji aplikasi yang sudah jadi tanpa dokumen PRD/SRS yang lengkap? Ini kondisi kami saat menguji yajaya.store.
+16. Kendala apa yang paling sering muncul di lapangan, dan bagaimana menyiasatinya? Misalnya saat developer menolak bug report, atau akses ke sistem tidak diberikan.
+17. Sejauh mana QA dilibatkan sebelum proses coding dimulai, misalnya saat review desain UI/UX atau spesifikasi produk?
+18. Menurut Anda, apakah berkarier sebagai tester masih menjanjikan? Jenjang kariernya seperti apa, dan apa kesalahan paling umum mahasiswa/pemula saat pertama kali menguji aplikasi web nyata?
 
 Jawaban narasumber:
 > (diisi saat wawancara — belum ada jawaban)
 
 ### G. Penutup
-27. Satu saran terpenting untuk mahasiswa yang baru belajar QA?
-28. Apakah ada dokumen/contoh test plan yang boleh dijadikan referensi (tanpa data rahasia perusahaan)?
+19. Satu saran terpenting untuk mahasiswa yang baru belajar QA?
+20. Apakah ada dokumen/contoh test plan yang boleh dijadikan referensi (tanpa data rahasia perusahaan)?
 
 Jawaban narasumber:
 > (diisi saat wawancara — belum ada jawaban)
