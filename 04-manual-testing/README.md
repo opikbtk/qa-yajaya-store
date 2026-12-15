@@ -27,3 +27,5 @@ Pengujian berdasarkan pengalaman tester: menebak di mana kemungkinan salahnya (e
 | White-box (structure-based) | 0 | Tidak dilakukan, di luar sudut pandang laporan |
 
 Total test case tetap 39 — grey-box bukan tambahan di luar itu, melainkan cara pandang kedua atas 6 test case yang sudah ada.
+
+Folder ini berisi log eksekusi manual 2-4 Desember 2026 beserta bukti screenshot-nya.
