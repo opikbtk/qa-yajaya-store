@@ -147,9 +147,36 @@ tapi tombol utamanya tidak.
 
 ## 6. Wawancara
 
-**Blocked.** Sampai dengan 11 Desember 2026, wawancara belum terlaksana karena belum tersedia narasumber QA/tester berpengalaman minimal 3 tahun yang berhasil dikonfirmasi. Oleh karena itu, bagian ini tidak diisi dengan hasil wawancara dan tidak dibuat berdasarkan asumsi atau jawaban fiktif.
+Wawancara terlaksana pada Rabu, 16 Desember 2026 pukul 21.00 WIB
+dengan Yudi Prastio, Senior Development Engineer in Test (SDET) di
+Gojek Indonesia, yang berpengalaman di bidang QA/testing sejak 2018
+dan saat ini menangani proyek GoPay Merchant App. Wawancara
+dilakukan lewat panggilan suara selama kurang lebih 19 menit,
+direkam dengan izin narasumber, dan dihadiri ketiga anggota
+kelompok. Ringkasan jawaban lengkapnya ada di
+[07-interview/interview-transcript.md](../07-interview/interview-transcript.md),
+rekamannya tersimpan di Google Drive.
 
-Tindak lanjut: mencari kandidat narasumber, menghubungi kandidat, dan menjadwalkan wawancara apabila ada yang bersedia.
+Poin validasi terpenting dari narasumber:
+
+- Black-box dan white-box di industri dipilih sesuai kebutuhan;
+  sudut pandang pelanggan yang kami pakai sejalan dengan praktik
+  tersebut.
+- Boundary value analysis untuk login dibenarkan: test case login
+  memang dibuat dengan mencoba batas input, misalnya panjang
+  password dan karakter khusus.
+- Bug yang menghalangi alur utama pengguna dikategorikan blocker
+  (P0) dan harus langsung diperbaiki. Tombol "Pesan Sekarang" yang
+  mengarah ke halaman login (BUG-11) divalidasi termasuk parah
+  karena menghalangi pelanggan memesan, jadi tetap prioritas
+  perbaikan pertama.
+- Pengujian keamanan mendalam (pentest) di industri ditangani tim
+  infra/security terpisah, jadi temuan header keamanan
+  (BUG-12 s.d. BUG-14) tetap dicatat dengan prioritas di bawah bug
+  fungsional yang menghalangi order.
+- Pembagian manual dan otomatis ditentukan timeline; untuk web,
+  narasumber merekomendasikan Selenium atau Playwright, sekelas
+  dengan Cypress yang kami pakai.
 
 ## 7. Kesimpulan dan Rekomendasi
 
@@ -176,5 +203,7 @@ Tindak lanjut: mencari kandidat narasumber, menghubungi kandidat, dan menjadwalk
   akun dengan peran berbeda, di luar sudut pandang pelanggan;
   JMeter dan ZAP tidak
   bisa dijalankan di mesin ini (keduanya sudah dijalankan di
-  laptop — lihat §5); wawancara Blocked karena belum ada
-  narasumber.
+  laptop — lihat §5); wawancara baru terlaksana
+  16 Desember 2026 menjelang pengumpulan, jadi masukannya dipakai
+  untuk validasi akhir, bukan untuk mengubah test case yang sudah
+  dieksekusi.
