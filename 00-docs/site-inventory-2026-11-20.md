@@ -106,3 +106,5 @@ Halaman profil (/dashboard/profil) menampilkan Nama Lengkap "hansenfarm", email 
 ## Batasan penelusuran ini
 
 Penelusuran ini baru dari desktop, jadi tampilan HP dan tablet belum diuji. Yang masih belum bisa dicek: timeline tracking produksi dan invoice, karena keduanya baru muncul setelah ada pesanan — akun tes ini belum pernah memesan. Pesan error login tidak bisa dicek karena tidak ada kolom login. Pengiriman pesan WhatsApp dan pembelian lewat Shopee tidak dicoba. Tombol WhatsApp melayang, isi peta di halaman kontak, 17 halaman detail produk selain kaos-30s dan hoodie, dan tombol sortir Populer, Terbaru, Terlaris belum sempat dicek. Angka 5.0 dari 29 ulasan Google dan jumlah terjual di kartu produk itu klaim yang tertulis di halaman, belum kami verifikasi dari sumber lain.
+
+Inventaris ini dipakai untuk menentukan halaman dan fitur mana saja yang masuk ruang lingkup pengujian.
