@@ -14,7 +14,8 @@ Diisi setelah kandidat ditemukan, dari profil publiknya (mis. LinkedIn) — buka
 
 | Periode | Perusahaan | Peran | Fokus utama |
 |---|---|---|---|
-| (belum ada kandidat) | | | |
+| Kurang lebih 2 tahun terakhir | Gojek Indonesia | Senior Development Engineer in Test (SDET) | Pengujian GoPay Merchant App |
+| 2018–sekarang | Industri QA/testing | QA/Software Tester | Pengujian aplikasi merchant, termasuk MokaPOS |
 
 ## Daftar pertanyaan (semi-terstruktur)
 ### A. Profil & pengalaman
@@ -82,8 +83,8 @@ Jawaban narasumber:
 - Minta narasumber mengonfirmasi ringkasan sebelum dimasukkan ke laporan akhir.
 
 ## Status
-- [ ] Kandidat narasumber dicari — BELUM ADA (pencarian dilanjutkan; batas akhir pengumpulan 19 Des 2026)
-- [ ] Jadwal wawancara — BELUM
-- [ ] Transkrip — BELUM
+- [x] Kandidat narasumber — Yudi Prastio, Senior Development Engineer in Test di Gojek Indonesia (pengalaman QA sejak 2018)
+- [x] Jadwal wawancara — Rabu, 16 Desember 2026, pukul 21.00 WIB (panggilan suara, direkam dengan izin)
+- [x] Transkrip — [interview-transcript.md](interview-transcript.md)
 
-Panduan ini dipakai apa adanya kalau nanti ada narasumber yang bersedia diwawancarai.
+Panduan ini dipakai pada wawancara 16 Desember 2026; ringkasan jawabannya ada di [interview-transcript.md](interview-transcript.md).
