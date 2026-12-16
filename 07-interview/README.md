@@ -1,20 +1,12 @@
 # Interview
 
-Folder ini berisi panduan wawancara dengan QA/tester berpengalaman (minimal 3 tahun pengalaman).
+Folder ini berisi panduan dan hasil wawancara dengan QA/tester berpengalaman (minimal 3 tahun pengalaman).
 
 - [interview-guide.md](interview-guide.md) — daftar pertanyaan dan format wawancara.
+- [interview-transcript.md](interview-transcript.md) — ringkasan hasil wawancara 16 Desember 2026.
 
 ## Status Wawancara
 
-**Status: Blocked** — wawancara belum terlaksana karena belum tersedia narasumber QA/tester yang memenuhi kriteria pengalaman minimal 3 tahun.
+**Status: Selesai** — wawancara terlaksana pada Rabu, 16 Desember 2026 pukul 21.00 WIB dengan Yudi Prastio, Senior Development Engineer in Test di Gojek Indonesia (pengalaman QA sejak 2018). Wawancara dilakukan lewat panggilan suara selama kurang lebih 19 menit dan direkam dengan izin narasumber.
 
-Sampai dengan 14 Desember 2026, belum ada narasumber yang berhasil dikonfirmasi. Pencarian dilanjutkan sampai batas akhir pengumpulan 19 Desember 2026. Oleh karena itu, hasil wawancara tidak dicantumkan dalam laporan akhir dan tidak dibuat berdasarkan asumsi atau jawaban fiktif.
-
-## Tindak Lanjut
-
-- Mencari kandidat narasumber QA/tester berpengalaman minimal 3 tahun.
-- Menghubungi kandidat dan meminta kesediaan untuk diwawancarai.
-- Menjadwalkan wawancara apabila kandidat tersedia.
-- Mendokumentasikan hasil wawancara setelah kegiatan benar-benar terlaksana.
-
-Apabila wawancara belum dapat dilaksanakan hingga laporan dikumpulkan, status tetap dicatat sebagai **Blocked**.
+Rekaman wawancara tersimpan di [Google Drive](https://drive.google.com/file/d/1A9UeYBoWmifFDnjgnB15GPTHAuWw7i7-/view?usp=sharing), ringkasan jawabannya ada di [interview-transcript.md](interview-transcript.md).
