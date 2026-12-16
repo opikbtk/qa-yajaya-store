@@ -136,7 +136,7 @@ Plan pengetesan mengikuti panduan standar yang dipilih kelompok. Detail lengkap 
 
 **Jenis pengujian per karakteristik kualitas (ISO 25010:2023):** functional suitability, interaction capability, reliability (prioritas tinggi), performance efficiency, security (prioritas sedang). Maintainability, flexibility, dan safety tidak dinilai karena butuh akses kode dan infrastruktur.
 
-> **Yang masih tertahan:** wawancara (Blocked — belum ada narasumber), JMeter (tidak jalan di VM karena proxy).
+> **Catatan:** JMeter tidak jalan di VM karena proxy, jadi dijalankan di laptop. Wawancara praktisi QA sudah terlaksana 16 Desember 2026.
 
 ## 5. Status Proyek
 
@@ -148,7 +148,7 @@ Plan pengetesan mengikuti panduan standar yang dipilih kelompok. Detail lengkap 
 - **Performance testing:** JMeter menjalankan 4 skenario dengan total 1.380 sampel dan 0 error.
 - **Security testing:** OWASP ZAP menghasilkan 6 alert, termasuk 3 temuan Medium yang didokumentasikan sebagai BUG-12 sampai BUG-14.
 - **Dashboard pelanggan:** sudah diuji menggunakan akun Google untuk memeriksa menu, statistik, formulir order, dan tracking. Invoice belum dapat diuji karena membutuhkan pesanan sungguhan.
-- **Wawancara:** belum dilaksanakan karena belum tersedia narasumber. Panduan wawancara sudah disiapkan.
+- **Wawancara:** selesai 16 Desember 2026 dengan Yudi Prastio, Senior Development Engineer in Test di Gojek Indonesia (pengalaman QA sejak 2018). Ringkasannya ada di [07-interview/interview-transcript.md](07-interview/interview-transcript.md).
 
 ### Ringkasan Hasil
 
@@ -213,10 +213,11 @@ qa-yajaya-store/
 │   └── security-dast/                      # Panduan baseline OWASP ZAP
 ├── 06-bug-reports/
 │   ├── README.md
-│   └── bug-reports.md                      # Bug report (11 bug)
+│   └── bug-reports.md                      # Bug report (15 bug)
 ├── 07-interview/
 │   ├── README.md
-│   └── interview-guide.md                  # Panduan wawancara (Blocked)
+│   ├── interview-guide.md                  # Panduan wawancara
+│   └── interview-transcript.md             # Transkrip wawancara 16 Des 2026
 └── 08-test-report/
     ├── README.md
     └── test-report.md                      # Laporan akhir (verdict: belum layak rilis)
@@ -293,7 +294,7 @@ gantt
 | Tahap 4: bug report | 20–27 Nov 2026 | Selesai (di-push 27 Nov 2026) |
 | Tahap 5: test report | 29 Nov–4 Des 2026 | Selesai |
 | Tahap 6: automation (Cypress, JMeter, ZAP) | 30 Nov–4 Des 2026 | Selesai (Cypress, JMeter, dan ZAP sudah jalan 4 Des 2026) |
-| Tahap 7: wawancara QA/tester | 30 Nov–2 Des 2026 | Ditunda (Blocked, belum ada narasumber) |
+| Tahap 7: wawancara QA/tester | 30 Nov–2 Des 2026 | Selesai 16 Des 2026 (sempat tertunda menunggu narasumber) |
 | Eksekusi formal test case + retest | 2–3 Des 2026 | Selesai |
 | Finalisasi laporan + push terakhir | 4–5 Des 2026 | Berjalan |
 
