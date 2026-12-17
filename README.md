@@ -148,7 +148,7 @@ Plan pengetesan mengikuti panduan standar yang dipilih kelompok. Detail lengkap 
 - **Performance testing:** JMeter menjalankan 4 skenario dengan total 1.380 sampel dan 0 error.
 - **Security testing:** OWASP ZAP menghasilkan 6 alert, termasuk 3 temuan Medium yang didokumentasikan sebagai BUG-12 sampai BUG-14.
 - **Dashboard pelanggan:** sudah diuji menggunakan akun Google untuk memeriksa menu, statistik, formulir order, dan tracking. Invoice belum dapat diuji karena membutuhkan pesanan sungguhan.
-- **Wawancara:** selesai 16 Desember 2026 dengan Yudi Prastio, Senior Development Engineer in Test di Gojek Indonesia (pengalaman QA sejak 2018). Ringkasannya ada di [07-interview/interview-transcript.md](07-interview/interview-transcript.md).
+- **Wawancara:** selesai 16 Desember 2026 dengan Yudi Prasetyo, Senior Development Engineer in Test di Gojek Indonesia (pengalaman QA sejak 2018). Ringkasannya ada di [07-interview/interview-transcript.md](07-interview/interview-transcript.md), rekamannya di [Google Drive](https://drive.google.com/file/d/1A9UeYBoWmifFDnjgnB15GPTHAuWw7i7-/view?usp=sharing).
 
 ### Ringkasan Hasil
 
