@@ -117,3 +117,5 @@ Diisi setelah eksekusi formal — satu baris per bug, bukan per test case.
 | ID | Temuan | Langkah reproduksi | Severity | Test case terkait |
 |---|---|---|---|---|
 | BUG-11 | Tombol "Pesan Sekarang" di halaman produk mengarah ke /login, bukan WhatsApp | Klik tombol di /produk/kaos-30s (tombol JS tanpa href) → redirect ke /login?next=/produk/kaos-30s | Major | TC-K10 | |
+
+Log ini mencatat hasil eksekusi per test case, termasuk yang gagal dan bug terkaitnya.
