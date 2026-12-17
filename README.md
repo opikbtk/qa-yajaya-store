@@ -100,6 +100,8 @@ Sudut pandang ini dipilih supaya hasil pengujian mencerminkan pengalaman pelangg
 - **Dokumentasi Test Case & Bug Report:** Markdown.
 - **Alat Otomatis:** Cypress untuk E2E, Apache JMeter untuk performance testing, dan OWASP ZAP untuk security DAST (Tahap 6, sudah dijalankan).
 
+Pemilihan metode di atas didukung standar dan jurnal yang ada di folder references.
+
 ## 4. Plan Pengetesan (Sesuai ISO)
 
 Plan pengetesan mengikuti panduan standar yang dipilih kelompok. Detail lengkap ada di [02-test-plan/test-plan.md](02-test-plan/test-plan.md).
