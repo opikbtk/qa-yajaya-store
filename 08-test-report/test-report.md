@@ -148,14 +148,14 @@ tapi tombol utamanya tidak.
 ## 6. Wawancara
 
 Wawancara terlaksana pada Rabu, 16 Desember 2026 pukul 21.00 WIB
-dengan Yudi Prastio, Senior Development Engineer in Test (SDET) di
+dengan Yudi Prasetyo, Senior Development Engineer in Test (SDET) di
 Gojek Indonesia, yang berpengalaman di bidang QA/testing sejak 2018
 dan saat ini menangani proyek GoPay Merchant App. Wawancara
 dilakukan lewat panggilan suara selama kurang lebih 19 menit,
 direkam dengan izin narasumber, dan dihadiri ketiga anggota
 kelompok. Ringkasan jawaban lengkapnya ada di
 [07-interview/interview-transcript.md](../07-interview/interview-transcript.md),
-rekamannya tersimpan di Google Drive.
+rekamannya tersimpan di [Google Drive](https://drive.google.com/file/d/1A9UeYBoWmifFDnjgnB15GPTHAuWw7i7-/view?usp=sharing).
 
 Poin validasi terpenting dari narasumber:
 
