@@ -66,3 +66,5 @@ Hasil scan 4 Desember 2026 tersedia di:
 Hasil pengujian otomatis merupakan pelengkap pengujian manual. Temuan yang berpotensi menjadi bug harus diperiksa terlebih dahulu terhadap dokumen bug report agar tidak terjadi duplikasi.
 
 Setiap pembaruan hasil pengujian perlu mencantumkan tanggal pelaksanaan, tools atau versi yang digunakan, serta ringkasan hasilnya.
+
+Pengujian otomatis dijalankan di Tahap 6, setelah eksekusi manual selesai.
