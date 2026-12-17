@@ -1,6 +1,6 @@
 # Transkrip Wawancara Praktisi QA
 
-- **Narasumber:** Yudi Prastio — Senior Development Engineer in Test (SDET), Gojek Indonesia
+- **Narasumber:** Yudi Prasetyo — Senior Development Engineer in Test (SDET), Gojek Indonesia
 - **Pengalaman:** di bidang QA/testing sejak 2018 (kurang lebih 8 tahun); sekitar 2 tahun terakhir menangani proyek GoPay Merchant App
 - **Tanggal:** Rabu, 16 Desember 2026, pukul 21.00 WIB
 - **Media:** panggilan suara, direkam dengan izin narasumber
@@ -12,7 +12,7 @@ Pertanyaan mengikuti [panduan wawancara](interview-guide.md); yang ditanyakan ad
 
 ## Profil narasumber
 
-Pak Yudi Prastio adalah Senior Development Engineer in Test di Gojek Indonesia. Saat ini beliau menangani proyek GoPay Merchant App, aplikasi untuk merchant yang antara lain bisa membuat QRIS dalam waktu kurang dari lima menit. Sebelumnya beliau mengerjakan pengujian untuk MokaPOS, aplikasi kasir (POS) untuk merchant. Beliau terjun ke bidang quality assurance sejak 2018, jadi pengalamannya sudah jauh di atas syarat minimal 3 tahun yang ditetapkan di test plan kami.
+Pak Yudi Prasetyo adalah Senior Development Engineer in Test di Gojek Indonesia. Saat ini beliau menangani proyek GoPay Merchant App, aplikasi untuk merchant yang antara lain bisa membuat QRIS dalam waktu kurang dari lima menit. Sebelumnya beliau mengerjakan pengujian untuk MokaPOS, aplikasi kasir (POS) untuk merchant. Beliau terjun ke bidang quality assurance sejak 2018, jadi pengalamannya sudah jauh di atas syarat minimal 3 tahun yang ditetapkan di test plan kami.
 
 ## Ringkasan jawaban
 
