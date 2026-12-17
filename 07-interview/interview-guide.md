@@ -83,7 +83,7 @@ Jawaban narasumber:
 - Minta narasumber mengonfirmasi ringkasan sebelum dimasukkan ke laporan akhir.
 
 ## Status
-- [x] Kandidat narasumber — Yudi Prastio, Senior Development Engineer in Test di Gojek Indonesia (pengalaman QA sejak 2018)
+- [x] Kandidat narasumber — Yudi Prasetyo, Senior Development Engineer in Test di Gojek Indonesia (pengalaman QA sejak 2018)
 - [x] Jadwal wawancara — Rabu, 16 Desember 2026, pukul 21.00 WIB (panggilan suara, direkam dengan izin)
 - [x] Transkrip — [interview-transcript.md](interview-transcript.md)
 
