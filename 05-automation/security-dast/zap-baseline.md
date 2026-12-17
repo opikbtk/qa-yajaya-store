@@ -36,3 +36,5 @@ ringkasan: [ZAP-FINDINGS.md](ZAP-FINDINGS.md).
 
 - [x] ZAP sudah dijalankan (ZAP desktop 2.17.1, Automated Scan, 4 Des 2026)
 - [x] Laporan baseline sudah ada ([zap-baseline-report-2026-12-04.html](zap-baseline-report-2026-12-04.html))
+
+Baseline scan dijalankan tanpa login, jadi cakupannya halaman publik saja.
