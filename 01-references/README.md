@@ -7,3 +7,5 @@ Folder ini berisi daftar acuan standar dan jurnal yang dipakai laporan ini. Semu
 Standar-standar ini dipakai sebagai acuan test plan, teknik pengujian, dan format laporan; jurnalnya membahas Cypress, JMeter, dan ZAP/DAST, dipakai untuk membenarkan pemilihan tools otomatisasi. Rinciannya ada di README utama §3 (Alasan Pemilihan Metode) dan §4 (Plan Pengetesan).
 
 Semua referensi di atas diterbitkan tahun 2022-2026, sesuai syarat tugas.
+
+Jurnal yang dipakai membahas Cypress, JMeter, dan ZAP sesuai tools yang dipilih.
