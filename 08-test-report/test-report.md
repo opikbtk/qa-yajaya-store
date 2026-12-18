@@ -12,7 +12,7 @@ didokumentasikan sebelum eksekusi, plus **1 bug baru** yang ketemu
 saat eksekusi, **3 bug baru** dari scan keamanan ZAP 4 Des 2026,
 dan **1 bug baru** dari pemeriksaan dashboard 4 Des 2026 (BUG-15).
 
-**Verdict: BELUM LAYAK RILIS** — tiga bug Major dari
+**Verdict: BELUM LAYAK RILIS**, tiga bug Major dari
 sebelumnya masih ada (BUG-01, BUG-02, BUG-03), ditambah satu regresi
 Major baru (BUG-11) dan tiga bug Major baru dari scan ZAP
 (BUG-12 s.d. BUG-14: header keamanan CSP, CORS, dan
@@ -29,7 +29,7 @@ Verdict ini diambil setelah seluruh test case dieksekusi dan semua bug didokumen
 
 - Yang diuji: website yajaya.store multi-halaman, 19 produk,
   login Google-only, order lewat WhatsApp (tanpa cart/checkout).
-- Pengujian API: terbatas — yajaya.store tidak punya API publik
+- Pengujian API: terbatas, yajaya.store tidak punya API publik
   (lihat test plan §5.5). Tidak ada pengujian API terhadap
   yajaya.store di laporan ini.
 - Invoice dan timeline tracking produksi belum bisa diuji karena
@@ -63,12 +63,12 @@ Per kategori:
 Tidak ada test case yang Blocked. TC-L09 dihapus dari daftar test
 case (4 Des 2026) karena butuh akun dengan peran berbeda, di luar
 sudut pandang pelanggan. TC-L07 dan TC-L08 sudah lolos: dites 4 Des
-2026 oleh user di browser sendiri dengan akun tes hansenfarm — login
+2026 oleh user di browser sendiri dengan akun tes hansenfarm: login
 berhasil, dashboard, tracking, form order 6 langkah, dan profil
 tampil. TC-L08 lolos sebagian: bagian invoice tidak bisa dites tanpa
 pesanan beneran. TC-AX02 (responsif mobile) juga sudah lolos: dites
-4 Des 2026 lewat Chrome DevTools di viewport 360×800 dan 768×1024
-— tampil rapi, tanpa scroll horizontal.
+4 Des 2026 lewat Chrome DevTools di viewport 360×800 dan 768×1024:
+tampil rapi, tanpa scroll horizontal.
 
 
 ## 4. Ringkasan Bug
@@ -85,8 +85,8 @@ Hasil retest 3 Des 2026 terhadap 10 bug lama, plus 1 bug baru dari eksekusi, 3 b
 | BUG-06 | Gambar produk ilustrasi SVG generik, ada yang salah bentuk | Minor | Masih ada (TC-K12) |
 | BUG-07 | Artikel blog sudah lama, dari 2024 | Cosmetic | Masih ada (TC-B02) |
 | BUG-08 | Judul halaman katalog dobel | Cosmetic | Masih ada (TC-NV03) |
-| BUG-09 | Footer "©2026YAJAYA STORE" tanpa spasi | Cosmetic | Sudah tidak muncul (TC-NV04 — footer kini "© 2026 YAJAYA STORE") |
-| BUG-10 | Iframe peta di /kontak tampil kosong | Minor (kandidat) | Sudah tidak muncul (TC-NV05 — peta tampil lengkap) |
+| BUG-09 | Footer "©2026YAJAYA STORE" tanpa spasi | Cosmetic | Sudah tidak muncul (TC-NV04, footer kini "© 2026 YAJAYA STORE") |
+| BUG-10 | Iframe peta di /kontak tampil kosong | Minor (kandidat) | Sudah tidak muncul (TC-NV05, peta tampil lengkap) |
 | BUG-11 | Tombol "Pesan Sekarang" di halaman produk mengarah ke /login, bukan WhatsApp | Major | Baru, ketemu saat eksekusi (TC-K10) |
 | BUG-12 | Header Content-Security-Policy (CSP) tidak dipasang | Major | Baru, ketemu saat scan ZAP (4 Des 2026) |
 | BUG-13 | Konfigurasi CORS mengizinkan semua domain (Access-Control-Allow-Origin: *) | Major | Baru, ketemu saat scan ZAP (4 Des 2026) |
@@ -95,13 +95,13 @@ Hasil retest 3 Des 2026 terhadap 10 bug lama, plus 1 bug baru dari eksekusi, 3 b
 
 BUG-11 ini regresi: di pengujian 20 Nov tombol yang sama masih
 mengarah ke WhatsApp. Link WhatsApp mengambang di halaman produk
-masih jalan ke wa.me, jadi pelanggan masih bisa order lewat situ —
+masih jalan ke wa.me, jadi pelanggan masih bisa order lewat situ,
 tapi tombol utamanya tidak.
 
 ## 5. Hasil Pengujian Otomatis
 
 - **Cypress E2E:** run pertama 3 Des 2026 14:46 WIB, 23 detik,
-  15 tes — 8 lolos, 1 gagal, 6 pending (di-skip). Yang lolos:
+  15 tes: 8 lolos, 1 gagal, 6 pending (di-skip). Yang lolos:
   homepage, halaman login/register, /dashboard dilempar ke /login,
   katalog 19 produk, search "denim", filter Hoodie, link wa.me di
   halaman produk (hanya cek href-nya ada), dan rute /cart,
@@ -113,11 +113,11 @@ tapi tombol utamanya tidak.
   "Rp10.000"). Perbaikannya diterapkan 4 Des
   (`cy.get('select').select('harga-asc')` + assert "Rp 10.000"),
   lalu di-run ulang 4 Des 2026: **9 lolos, 0 gagal, 6 pending**,
-  16 detik — semua spec lolos. Secara manual, sortir harga juga
+  16 detik, semua spec lolos. Secara manual, sortir harga juga
   sudah Pass (TC-K06). Catatan: hasil Cypress TC-K10 hanya
   memastikan link wa.me ada di halaman, bukan tombol
-  "Pesan Sekarang"-nya — jadi hasil itu tidak membantah BUG-11.
-- **JMeter:** sudah jalan di laptop 4 Des 2026 — empat skenario,
+  "Pesan Sekarang"-nya, jadi hasil itu tidak membantah BUG-11.
+- **JMeter:** sudah jalan di laptop 4 Des 2026: empat skenario,
   semuanya baca-saja (GET) ke Home, Katalog, Sablon; total 1.380
   sampel, semuanya HTTP 200, 0 error, semuanya di bawah batas
   5.000 ms (TC-PF04): baseline 10 user (30 sampel, rata-rata
@@ -129,11 +129,11 @@ tapi tombol utamanya tidak.
   dan stress dijalankan di batas bawah rentang test plan §5.2
   (50 dari 50–100, 200 dari 200–500); stress 500 user belum
   dicoba. Di VM ini JMeter tetap tidak bisa jalan (sampler
-  HTTP-nya mengabaikan semua konfigurasi proxy — 3 run × 30
+  HTTP-nya mengabaikan semua konfigurasi proxy: 3 run × 30
   sampel, semuanya error).
 - **OWASP ZAP (DAST):** sudah jalan di laptop 4 Des 2026 (ZAP desktop
   2.17.1, Automated Scan: spider + active scan, tanpa login dan tanpa
-  submit form): 6 alert — 0 High, 3 Medium, 1 Low, 2 Informational.
+  submit form): 6 alert: 0 High, 3 Medium, 1 Low, 2 Informational.
   Tiga Medium jadi bug baru: BUG-12 (header CSP tidak dipasang),
   BUG-13 (CORS `Access-Control-Allow-Origin: *` di file font dan
   favicon), BUG-14 (header Anti-clickjacking tidak dipasang). Low
@@ -141,7 +141,7 @@ tapi tombol utamanya tidak.
   (aturan cache, respon dari cache) dicatat sebagai catatan, bukan
   bug. Tidak ada SQL injection, XSS aktif, atau kebocoran data yang
   terdeteksi.
-- **HTTP smoke test:** 5 dari 5 lolos (30 Nov 2026 — homepage 200,
+- **HTTP smoke test:** 5 dari 5 lolos (30 Nov 2026, homepage 200,
   835 ms). Hasil manual TC-PF04 juga mendukung: semua halaman HTTP
   200 dan render sekitar 1–2 detik di desktop.
 
@@ -196,6 +196,9 @@ Poin validasi terpenting dari narasumber:
   anti-clickjacking (BUG-12 s.d. BUG-14). Setelah itu, lanjut ke
   BUG-04, BUG-05, dan BUG-06, lalu perbaiki artikel blog lama dan
   judul katalog dobel (BUG-07, BUG-08).
+
+Rekomendasi di atas diurutkan dari yang paling mengganggu pelanggan.
+
 - **Keterbatasan pengujian:** tidak ada pengujian API (§5.5 test
   plan); invoice dan tracking produksi belum bisa diuji tanpa
   pesanan sungguhan (jadi bagian invoice di TC-L08 tetap belum
@@ -203,7 +206,7 @@ Poin validasi terpenting dari narasumber:
   akun dengan peran berbeda, di luar sudut pandang pelanggan;
   JMeter dan ZAP tidak
   bisa dijalankan di mesin ini (keduanya sudah dijalankan di
-  laptop — lihat §5); wawancara baru terlaksana
+  laptop, lihat §5); wawancara baru terlaksana
   16 Desember 2026 menjelang pengumpulan, jadi masukannya dipakai
   untuk validasi akhir, bukan untuk mengubah test case yang sudah
   dieksekusi.
