@@ -1,4 +1,4 @@
-# QA Testing — Website yajaya.store
+# QA Testing: Website yajaya.store
 
 Laporan tugas Testing & QA: pengujian website katalog kaos polos dan sablon DTF satuan milik Yajaya Store, Parung, Bogor. Pengujian dilakukan murni dari sudut pandang pelanggan (external / customer perspective): semua yang diuji adalah antarmuka pengguna, alur bisnis, perilaku HTTP dan performa, serta validasi input dari luar. Pengujian white-box belum dapat dilakukan karena kelompok tidak memperoleh akses ke source code backend. Oleh karena itu, pengujian yang telah dilakukan pada tahap ini berfokus pada black-box testing dari sisi pelanggan. Keterbatasan white-box testing akan dicatat dalam laporan dan dikonsultasikan kepada dosen/pihak terkait.
 
@@ -23,7 +23,7 @@ Pengujian difokuskan pada modul-modul utama yang dapat diakses oleh pengunjung (
 - Modul Dashboard Pelanggan (Ringkasan Akun, Tracking Pesanan, Order Sablon Custom, Profil Pengguna).
 - Pengujian Antarmuka (UI/UX) dan Responsivitas pada berbagai ukuran layar (Desktop & Mobile).
 
-Di luar ruang lingkup: admin (di luar sudut pandang pelanggan), keranjang belanja dan checkout (tidak ada di website — rute `/cart` dan `/checkout` menghasilkan 404), invoice (baru muncul setelah pesanan sungguhan), pengujian API fungsional (tidak ada endpoint API publik), dan white-box testing (tidak ada akses ke source code).
+Di luar ruang lingkup: admin (di luar sudut pandang pelanggan), keranjang belanja dan checkout (tidak ada di website, rute `/cart` dan `/checkout` menghasilkan 404), invoice (baru muncul setelah pesanan sungguhan), pengujian API fungsional (tidak ada endpoint API publik), dan white-box testing (tidak ada akses ke source code).
 
 ## 📋 Identitas Penyusun
 
@@ -72,7 +72,7 @@ Website ini memenuhi kriteria tugas karena skalanya menengah ke bawah:
 - **Dibuat untuk usaha nyata, bukan tugas kuliah atau demo.** Website ini adalah etalase dan kanal order sungguhan untuk toko yang beroperasi. Itu penting: defect yang ditemukan di sini berdampak langsung ke pembeli dan ke pemilik toko, bukan sekadar nilai di atas kertas.
 - **Cukup kompleks untuk diuji dengan serius.** Ada multi-halaman, login, pencarian, filter, sortir, kalkulator harga sablon, galeri, dan blog. Cukup luas untuk black-box testing, UAT, dan otomatisasi, tetapi tidak sebesar e-commerce umum yang tidak mungkin selesai dalam satu semester.
 
-Website yang diuji adalah website multi-halaman: Home, Katalog, Sablon, Galeri, Blog, Tentang, Kontak, Login, Register, dan Dashboard, dengan 19 halaman detail produk dan 4 halaman artikel blog. Login dan register hanya bisa lewat Google — tidak ada kolom email atau password, dan tidak ada akun demo, jadi dashboard, tracking pesanan, dan invoice ada di balik login. Dashboard sudah diuji dengan akun Google — lihat Status Proyek.
+Website yang diuji adalah website multi-halaman: Home, Katalog, Sablon, Galeri, Blog, Tentang, Kontak, Login, Register, dan Dashboard, dengan 19 halaman detail produk dan 4 halaman artikel blog. Login dan register hanya bisa lewat Google, tidak ada kolom email atau password, dan tidak ada akun demo, jadi dashboard, tracking pesanan, dan invoice ada di balik login. Dashboard sudah diuji dengan akun Google, lihat Status Proyek.
 
 ## 2. Sudut Pandang Pengujian
 
@@ -108,14 +108,14 @@ Plan pengetesan mengikuti panduan standar yang dipilih kelompok. Detail lengkap 
 
 **Acuan standar** (lihat [01-references/standards-journals.md](01-references/standards-journals.md)):
 
-- **ISO/IEC/IEEE 29119-1:2022** — konsep umum dan terminologi software testing.
-- **ISO/IEC/IEEE 29119-5:2024** — keyword-driven testing, dipakai sebagai pola otomatisasi Cypress.
-- **ISO/IEC 25010:2023** — model kualitas produk (9 karakteristik) sebagai dasar pemilihan jenis pengujian.
-- **ISO/IEC 25002:2024** — panduan penyusunan model kualitas SQuaRE.
-- **ISO/IEC 25040:2024** — proses evaluasi kualitas, kerangka verdict akhir.
-- **IEEE 1012-2024** — Verification & Validation (V&V), pendukung traceability.
+- **ISO/IEC/IEEE 29119-1:2022**: konsep umum dan terminologi software testing.
+- **ISO/IEC/IEEE 29119-5:2024**: keyword-driven testing, dipakai sebagai pola otomatisasi Cypress.
+- **ISO/IEC 25010:2023**: model kualitas produk (9 karakteristik) sebagai dasar pemilihan jenis pengujian.
+- **ISO/IEC 25002:2024**: panduan penyusunan model kualitas SQuaRE.
+- **ISO/IEC 25040:2024**: proses evaluasi kualitas, kerangka verdict akhir.
+- **IEEE 1012-2024**: Verification & Validation (V&V), pendukung traceability.
 
-> Catatan: ISO/IEC/IEEE 29119-2, 29119-3, dan 29119-4 edisi terkininya tahun 2021, di luar rentang 2022–2026 — jadi ketiganya tidak masuk daftar referensi formal. Format test plan, test case, dan test report di repo ini mengikuti struktur yang dijelaskan standar-standar tersebut sebagai konvensi kerja. Penjelasan lengkapnya ada di [01-references/standards-journals.md](01-references/standards-journals.md).
+> Catatan: ISO/IEC/IEEE 29119-2, 29119-3, dan 29119-4 edisi terkininya tahun 2021, di luar rentang 2022–2026, jadi ketiganya tidak masuk daftar referensi formal. Format test plan, test case, dan test report di repo ini mengikuti struktur yang dijelaskan standar-standar tersebut sebagai konvensi kerja. Penjelasan lengkapnya ada di [01-references/standards-journals.md](01-references/standards-journals.md).
 
 **Langkah proses yang dilakukan:**
 
@@ -130,10 +130,10 @@ Plan pengetesan mengikuti panduan standar yang dipilih kelompok. Detail lengkap 
 
 | Metode | Yang diuji | Test case |
 | --- | --- | --- |
-| **Black-box** (metode utama) | Perilaku website dari sisi pelanggan: login, katalog, pencarian, filter, sortir, detail produk, kalkulator DTF, galeri, blog, navigasi — skenario positif & negatif, *equivalence partitioning*, *boundary value analysis*, *decision table*, *state transition* | 32 test case |
+| **Black-box** (metode utama) | Perilaku website dari sisi pelanggan: login, katalog, pencarian, filter, sortir, detail produk, kalkulator DTF, galeri, blog, navigasi, skenario positif & negatif, *equivalence partitioning*, *boundary value analysis*, *decision table*, *state transition* | 32 test case |
 | **Experience-based** | Error guessing & exploratory: menebak di mana kemungkinan salahnya dari pengalaman tester | 7 test case |
 | **Grey-box** | Alur yang disusun dari pengetahuan sebagian struktur internal (peta rute, struktur dashboard, sitemap) | 6 test case (tumpang tindih dengan black-box) |
-| **White-box** | Struktur kode dan jalur logika — **tidak dilakukan** (di luar sudut pandang pelanggan) | 0 |
+| **White-box** | Struktur kode dan jalur logika: **tidak dilakukan** (di luar sudut pandang pelanggan) | 0 |
 | **Automation** | Cypress E2E (smoke test), JMeter (load/stress/spike), OWASP ZAP (security DAST) | 15 tes Cypress |
 
 **Jenis pengujian per karakteristik kualitas (ISO 25010:2023):** functional suitability, interaction capability, reliability (prioritas tinggi), performance efficiency, security (prioritas sedang). Maintainability, flexibility, dan safety tidak dinilai karena butuh akses kode dan infrastruktur.
@@ -229,15 +229,15 @@ qa-yajaya-store/
 
 Klik tautan di bawah untuk langsung membuka folder yang dicari, tanpa menelusuri repositori satu per satu:
 
-- [00-docs](00-docs) — inventaris website (multi-halaman, 19 produk, login Google-only)
-- [01-references](01-references) — standar ISO/IEEE 29119 & 25010, jurnal 2022–2026
-- [02-test-plan](02-test-plan) — test plan: tujuan, ruang lingkup, jadwal, kriteria, risiko
-- [03-test-cases](03-test-cases) — test case manual (39 test case)
-- [04-manual-testing](04-manual-testing) — pendekatan black-box/grey-box/white-box, log eksekusi, bukti (screenshot)
-- [05-automation](05-automation) — skrip Cypress E2E, JMeter, panduan ZAP, dan hasil run
-- [06-bug-reports](06-bug-reports) — laporan bug (BUG-01 s.d. BUG-11) dan retest
-- [07-interview](07-interview) — panduan wawancara QA/tester
-- [08-test-report](08-test-report) — laporan akhir (verdict: belum layak rilis)
+- [00-docs](00-docs): inventaris website (multi-halaman, 19 produk, login Google-only)
+- [01-references](01-references): standar ISO/IEEE 29119 & 25010, jurnal 2022–2026
+- [02-test-plan](02-test-plan): test plan: tujuan, ruang lingkup, jadwal, kriteria, risiko
+- [03-test-cases](03-test-cases): test case manual (39 test case)
+- [04-manual-testing](04-manual-testing): pendekatan black-box/grey-box/white-box, log eksekusi, bukti (screenshot)
+- [05-automation](05-automation): skrip Cypress E2E, JMeter, panduan ZAP, dan hasil run
+- [06-bug-reports](06-bug-reports): laporan bug (BUG-01 s.d. BUG-15) dan retest
+- [07-interview](07-interview): panduan wawancara QA/tester
+- [08-test-report](08-test-report): laporan akhir (verdict: belum layak rilis)
 
 Tautan langsung ke file-file utama:
 
@@ -260,7 +260,7 @@ Test otomatis di proyek ini dijalankan di Tahap 6, pakai tiga tools utama plus s
 
 - **Cypress:** dari folder `05-automation/`, jalankan `npx cypress run`. Skripnya di `cypress/e2e/smoke.cy.js`.
 - **JMeter:** buka file `.jmx` di `05-automation/jmeter/` dengan JMeter 5.6.3 di laptop (tidak bisa jalan di VM ini karena proxy). Skenarionya: baseline 10 user, load 50, stress 200, spike 200.
-- **ZAP:** pakai ZAP desktop 2.17.1 (bukan Docker — Docker berisiko memicu layar pemulihan BitLocker), Automated Scan tanpa login. Panduannya di [security-dast/zap-baseline.md](05-automation/security-dast/zap-baseline.md).
+- **ZAP:** pakai ZAP desktop 2.17.1 (bukan Docker, karena Docker berisiko memicu layar pemulihan BitLocker), Automated Scan tanpa login. Panduannya di [security-dast/zap-baseline.md](05-automation/security-dast/zap-baseline.md).
 - **HTTP smoke test:** dijalankan ulang setelah ada perubahan di website.
 
 ## 8. Jadwal (Timeline)
@@ -344,10 +344,12 @@ flowchart LR
     H --> I[Selesai]
 ```
 
-Tidak ada keranjang atau checkout di website — pemesanan dan pembayaran dikonfirmasi lewat WhatsApp.
+Tidak ada keranjang atau checkout di website, pemesanan dan pembayaran dikonfirmasi lewat WhatsApp.
 
 ## Pernyataan Akademik (Disclaimer)
 
 Seluruh aktivitas pengujian yang terdokumentasi dalam repositori ini dilakukan secara etis dan semata-mata untuk keperluan pembelajaran akademik pada mata kuliah Testing & QA Perangkat Lunak di Universitas Pamulang. Pengujian dilakukan dari sudut pandang pelanggan (*black-box*), tanpa akses ke source code.
 
 Pengujian tidak melibatkan tindakan eksploitatif atau pengujian keamanan invasif yang dapat mengganggu ketersediaan layanan maupun data pada situs web <https://www.yajaya.store/>. Pengujian keamanan (OWASP ZAP) hanya berupa pemindaian standar tanpa login, tanpa submit form, dan tanpa mengubah data. Tidak ada pesanan sungguhan yang dibuat dan tidak ada pesan WhatsApp yang dikirim selama pengujian; pengujian login hanya memakai akun tes "hansenfarm", bukan akun pribadi.
+
+Laporan ini dikumpulkan dalam satu repositori sesuai syarat tugas.
